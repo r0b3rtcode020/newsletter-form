@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <script defer src="./js/scripts.js"></script>
+    <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+  </head>
+  <body>
+    <main class="wrapper">
+      <h1 class="visually-hidden">Newsletter sign-up form with success message</h1>
+      <!-- Sign-up form start -->
+      <article class="newsletter">
+        <picture class="newsletter__image">
+          <source
+            srcset="./assets/images/illustration-sign-up-mobile.svg"
+            media="(max-width: 767px)"
+          />
+          <source
+            srcset="./assets/images/illustration-sign-up-tablet.svg"
+            media="(max-width: 1023px)"
+          />
+          <img
+            src="./assets/images/illustration-sign-up-desktop.svg"
+            alt="Illustration sign-up desktop"
+          />
+        </picture>
+        <div class="newsletter__content">
+          <div class="newsletter__info">
+            <h2 class="newsletter__title">Stay updated!</h2>
+            <p class="newsletter__subtitle">
+              Join 60,000+ product managers receiving monthly updates on:
+            </p>
+            <ul class="newsletter__list">
+              <li class="newsletter__list-item">Product discovery and building what matters</li>
+              <li class="newsletter__list-item">Measuring to ensure updates are a success</li>
+              <li class="newsletter__list-item">And much more!</li>
+            </ul>
+          </div>
+          <form id="form" class="newsletter__form" novalidate>
+            <div class="newsletter__form-group">
+              <div class="newsletter__form-label-group">
+                <label for="email" class="newsletter__form-label">Email address</label>
+                <span class="newsletter__form-error">Valid email required</span>
+              </div>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                class="newsletter__form-email"
+                placeholder="email@company.com"
+              />
+            </div>
+            <button type="submit" class="newsletter__button">
+              Subscribe to monthly newsletter
+            </button>
+          </form>
+        </div>
+      </article>
+      <!-- Sign-up form end -->
+
+      <!-- Success message start -->
+      <dialog class="newsletter__modal">
+        <div class="newsletter__modal-content">
+          <figure class="newsletter__modal-success">
+            <img src="./assets/images/icon-success.svg" alt="Illustration success" />
+          </figure>
+          <h2 class="newsletter__modal-title">Thanks for subscribing!</h2>
+          <p class="newsletter__modal-text">
+            A confirmation email has been sent to <span></span>. Please open it and click the button
+            inside to confirm your subscription.
+          </p>
+        </div>
+        <button type="button" class="newsletter__button">Dismiss message</button>
+      </dialog>
+      <!-- Success message end -->
+    </main>
+  </body>
+</html>
