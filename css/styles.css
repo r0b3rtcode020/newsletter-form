@@ -21,7 +21,7 @@
   --clr-grey: hsl(0, 0%, 58%);
   --clr-white: hsl(0, 0%, 100%);
   --clr-black: hsl(0, 0%, 0%);
-  --clr-hover: hsl(4, 100%, 67%), hsl(346, 100%, 66%);
+  --clr-hover-gradient: linear-gradient(to right, hsl(4, 100%, 67%), hsl(346, 100%, 66%));
 
   /* Font */
   --ff-roboto: "Roboto", sans-serif;
@@ -305,7 +305,7 @@ input {
 
 .newsletter__button:hover,
 .newsletter__button:focus-visible {
-  background: linear-gradient(to right, var(--clr-hover));
+  background: var(--clr-hover-gradient);
   position: relative;
 }
 
@@ -317,7 +317,7 @@ input {
   inset: 0;
   background: inherit;
   border-radius: inherit;
-  translate: 0 var(--sp-16);
+  transform: translateY(var(--sp-16));
   filter: blur(var(--sp-16));
   opacity: 0.25;
 }
